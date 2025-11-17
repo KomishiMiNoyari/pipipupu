@@ -1,0 +1,27 @@
+body{
+    background-image: url(https://avatars.mds.yandex.net/i?id=fef41708de81b802159cbb607e4873c1_l-13106613-images-thumbs&n=13);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+div{
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Generic_turbofan_airplane.svg/546px-Generic_turbofan_airplane.svg.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    mix-blend-mode: multiply;
+    background-position: 100%;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 255, 255);
+    animation-name: anim;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    position:relative;
+}
+@keyframes anim{
+    0%{
+        left: 0;}
+
+        100%{
+        left: 90%;
+    }
+}
